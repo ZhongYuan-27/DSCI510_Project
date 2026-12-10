@@ -1,0 +1,8 @@
+﻿model,epoch,loss
+Repository + type,10,0.6868806766358415
+Repository,4,0.6914828312037787
+Repository + type + history,10,0.6924433512220899
+Repository + weekday,10,0.6927483477114749
+Repository + weekday + TF-IDF,10,0.6953739393061609
+Repository + history,10,0.7001712534243149
+Baseline,0,0.7084598328110528

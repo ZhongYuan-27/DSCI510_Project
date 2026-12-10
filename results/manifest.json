@@ -1,0 +1,9 @@
+{
+  "run": "20261118T085917_431441Z",
+  "selected_model": "Repository + type",
+  "epoch": 10,
+  "threshold": 0.5,
+  "issues": 849,
+  "training": 585,
+  "test": 163
+}

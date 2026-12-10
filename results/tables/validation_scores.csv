@@ -1,0 +1,32 @@
+﻿model,epoch,loss
+Baseline,0,0.7084598328110528
+Repository,1,0.6924892922080942
+Repository,4,0.6914828312037787
+Repository,10,0.6939811570837078
+Repository,30,0.7006730938226211
+Repository,100,0.707524824667114
+Repository + history,1,0.7188305938444242
+Repository + history,4,0.7076524005151216
+Repository + history,10,0.7001712534243149
+Repository + history,30,0.7872776884057144
+Repository + history,100,1.0509933953255586
+Repository + type,1,0.700574498501553
+Repository + type,4,0.6930412373366949
+Repository + type,10,0.6868806766358415
+Repository + type,30,0.7003937084695077
+Repository + type,100,0.7128577625050094
+Repository + type + history,1,0.6967933118780684
+Repository + type + history,4,0.6926461302630409
+Repository + type + history,10,0.6924433512220899
+Repository + type + history,30,0.6961583980350556
+Repository + type + history,100,1.0074323768171891
+Repository + weekday,1,0.699873007884526
+Repository + weekday,4,0.6944469551546393
+Repository + weekday,10,0.6927483477114749
+Repository + weekday,30,0.71837563747449
+Repository + weekday,100,0.7764772241214134
+Repository + weekday + TF-IDF,1,0.7039783885329668
+Repository + weekday + TF-IDF,4,0.6995593021799806
+Repository + weekday + TF-IDF,10,0.6953739393061609
+Repository + weekday + TF-IDF,30,0.7660399404692746
+Repository + weekday + TF-IDF,100,1.0757018648603394
