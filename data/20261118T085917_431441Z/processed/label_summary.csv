@@ -1,0 +1,187 @@
+﻿repo,labels,issue_count,closure_rate,duration_sample_size,median_closure_days
+matplotlib/matplotlib,(No label),29,1.0,29,1.448587962962963
+matplotlib/matplotlib,API: consistency,3,0.3333333333333333,1,1.998923611111111
+matplotlib/matplotlib,Build,1,1.0,1,264.38631944444444
+matplotlib/matplotlib,CI: testing,1,1.0,1,6.338773148148148
+matplotlib/matplotlib,Community support,12,1.0,12,2.2083969907407406
+matplotlib/matplotlib,Difficulty: Hard,1,0.0,0,
+matplotlib/matplotlib,Documentation,36,0.7777777777777778,28,4.402297453703704
+matplotlib/matplotlib,Documentation: API,1,1.0,1,20.05675925925926
+matplotlib/matplotlib,Documentation: build,1,1.0,1,13.006122685185185
+matplotlib/matplotlib,Documentation: examples,1,0.0,0,
+matplotlib/matplotlib,GUI: MacOSX,13,0.46153846153846156,6,32.686024305555556
+matplotlib/matplotlib,GUI: Qt,2,0.0,0,
+matplotlib/matplotlib,GUI: tk,2,0.5,1,29.570173611111112
+matplotlib/matplotlib,Maintenance,37,0.5135135135135135,19,20.05675925925926
+matplotlib/matplotlib,New feature,29,0.5172413793103449,15,6.2140625
+matplotlib/matplotlib,OS: Apple,7,0.42857142857142855,3,31.096354166666668
+matplotlib/matplotlib,Performance,2,0.0,0,
+matplotlib/matplotlib,Release critical,3,1.0,3,1.9778587962962964
+matplotlib/matplotlib,Security Hardening,1,0.0,0,
+matplotlib/matplotlib,backend: agg,4,0.25,1,3.261064814814815
+matplotlib/matplotlib,backend: ipympl,1,0.0,0,
+matplotlib/matplotlib,backend: pdf,2,1.0,2,18.295121527777777
+matplotlib/matplotlib,first-contribution,39,0.717948717948718,28,1.5936400462962963
+matplotlib/matplotlib,github_actions,1,1.0,1,119.31288194444444
+matplotlib/matplotlib,status: confirmed bug,21,0.8095238095238095,17,10.43875
+matplotlib/matplotlib,status: downstream fix required,2,1.0,2,0.5633506944444444
+matplotlib/matplotlib,status: duplicate,3,1.0,3,0.014560185185185185
+matplotlib/matplotlib,status: has patch,1,0.0,0,
+matplotlib/matplotlib,status: invalid,5,1.0,5,0.03490740740740741
+matplotlib/matplotlib,status: needs clarification,6,0.8333333333333334,5,0.9364583333333333
+matplotlib/matplotlib,status: needs comment/discussion,8,0.375,3,31.094386574074075
+matplotlib/matplotlib,status: needs confirmation,2,1.0,2,13.549704861111111
+matplotlib/matplotlib,status: upstream fix required,3,0.6666666666666666,2,33.494537037037034
+matplotlib/matplotlib,topic: animation,1,0.0,0,
+matplotlib/matplotlib,topic: annotation,1,0.0,0,
+matplotlib/matplotlib,topic: axes,2,0.0,0,
+matplotlib/matplotlib,topic: backends,1,0.0,0,
+matplotlib/matplotlib,topic: collections and mappables,1,0.0,0,
+matplotlib/matplotlib,topic: color/color & colormaps,3,0.6666666666666666,2,9.343859953703703
+matplotlib/matplotlib,topic: contour,5,0.6,3,14.598252314814815
+matplotlib/matplotlib,topic: date handling,1,1.0,1,0.4954398148148148
+matplotlib/matplotlib,topic: dpi and resolution,2,0.5,1,29.570173611111112
+matplotlib/matplotlib,topic: figures and subfigures,1,1.0,1,151.34597222222223
+matplotlib/matplotlib,topic: geometry manager,6,0.6666666666666666,4,1.9153182870370369
+matplotlib/matplotlib,topic: hist,1,1.0,1,18.253032407407407
+matplotlib/matplotlib,topic: images,2,1.0,2,26.22099537037037
+matplotlib/matplotlib,topic: markers,2,0.0,0,
+matplotlib/matplotlib,topic: mpl_toolkit,2,1.0,2,43.63600115740741
+matplotlib/matplotlib,topic: mplot3d,15,0.8,12,12.720063657407408
+matplotlib/matplotlib,topic: plotting methods,5,0.8,4,12.958437499999999
+matplotlib/matplotlib,topic: polar,1,1.0,1,0.0033564814814814816
+matplotlib/matplotlib,topic: rcparams,1,1.0,1,6.473634259259259
+matplotlib/matplotlib,topic: testing,4,0.75,3,0.973900462962963
+matplotlib/matplotlib,topic: text,5,0.6,3,40.05561342592593
+matplotlib/matplotlib,topic: text/fonts,12,0.4166666666666667,5,13.88949074074074
+matplotlib/matplotlib,topic: text/mathtext,2,0.0,0,
+matplotlib/matplotlib,topic: ticks axis labels,5,0.4,2,5.6095543981481475
+matplotlib/matplotlib,topic: typing,2,1.0,2,3.513582175925926
+numpy/numpy,(No label),45,0.6888888888888889,31,0.49135416666666665
+numpy/numpy,00 - Bug,107,0.8037383177570093,86,4.204155092592592
+numpy/numpy,01 - Enhancement,19,0.5263157894736842,10,27.342511574074074
+numpy/numpy,03 - Maintenance,4,0.75,3,6.996666666666667
+numpy/numpy,04 - Documentation,30,0.7666666666666667,23,1.7527199074074074
+numpy/numpy,05 - Testing,3,0.6666666666666666,2,4.242228009259259
+numpy/numpy,06 - Regression,2,1.0,2,1.9793055555555557
+numpy/numpy,07 - Deprecation,4,0.5,2,11.685416666666667
+numpy/numpy,09 - Backport-Candidate,1,0.0,0,
+numpy/numpy,27 - OpenBLAS,2,1.0,2,3.0405844907407404
+numpy/numpy,30 - API,1,0.0,0,
+numpy/numpy,32 - Installation,4,0.75,3,4.966666666666667
+numpy/numpy,33 - Question,8,1.0,8,0.7912442129629629
+numpy/numpy,36 - Build,1,0.0,0,
+numpy/numpy,39 - free-threading,13,0.7692307692307693,10,10.561875
+numpy/numpy,41 - Static typing,14,0.9285714285714286,13,0.21987268518518518
+numpy/numpy,50 - Duplicate,1,1.0,1,0.11953703703703704
+numpy/numpy,54 - Needs decision,2,0.0,0,
+numpy/numpy,57 - Close?,15,1.0,15,1.8493171296296296
+numpy/numpy,63 - C API,1,1.0,1,114.43047453703704
+numpy/numpy,Priority: low,2,1.0,2,16.90545138888889
+numpy/numpy,component: CI,9,0.8888888888888888,8,3.2953472222222224
+numpy/numpy,component: SIMD,3,0.3333333333333333,1,200.94609953703704
+numpy/numpy,component: distribution,1,1.0,1,11.407777777777778
+numpy/numpy,component: numpy._core,3,1.0,3,2.0429282407407405
+numpy/numpy,component: numpy.datetime64,3,0.3333333333333333,1,96.11810185185185
+numpy/numpy,component: numpy.f2py,4,0.25,1,0.09451388888888888
+numpy/numpy,component: numpy.fft,1,1.0,1,0.24280092592592592
+numpy/numpy,component: numpy.lib,1,0.0,0,
+numpy/numpy,component: numpy.ma,2,0.5,1,239.2778125
+numpy/numpy,component: numpy.polynomial,2,0.5,1,47.32730324074074
+numpy/numpy,component: numpy.random,2,0.5,1,0.14476851851851852
+numpy/numpy,component: numpy.ufunc,1,1.0,1,12.26537037037037
+numpy/numpy,component: swig,1,1.0,1,4.684212962962963
+numpy/numpy,sprintable,3,1.0,3,20.271886574074074
+numpy/numpy,sustain-2026,4,0.75,3,200.94609953703704
+pandas-dev/pandas,(No label),26,1.0,26,0.37175925925925923
+pandas-dev/pandas,API - Consistency,4,0.75,3,120.21880787037037
+pandas-dev/pandas,API Design,10,0.3,3,127.14989583333333
+pandas-dev/pandas,Accessors,1,1.0,1,100.93815972222222
+pandas-dev/pandas,Algos,1,1.0,1,119.54125
+pandas-dev/pandas,Apply,9,0.6666666666666666,6,15.055347222222222
+pandas-dev/pandas,Arrow,30,0.7666666666666667,23,28.26875
+pandas-dev/pandas,Benchmark,1,1.0,1,205.20399305555554
+pandas-dev/pandas,Bug,152,0.8157894736842105,124,14.192274305555555
+pandas-dev/pandas,Build,12,1.0,12,2.976961805555556
+pandas-dev/pandas,CI,6,0.8333333333333334,5,104.7768287037037
+pandas-dev/pandas,Categorical,3,1.0,3,2.3819675925925927
+pandas-dev/pandas,Change Default Keyword/Option Request,1,1.0,1,69.32310185185185
+pandas-dev/pandas,Closing Candidate,22,0.9545454545454546,21,16.91644675925926
+pandas-dev/pandas,Conditionals,2,1.0,2,134.3519039351852
+pandas-dev/pandas,Constructors,7,0.8571428571428571,6,35.30399305555555
+pandas-dev/pandas,Copy / view semantics,7,1.0,7,43.90578703703704
+pandas-dev/pandas,Cross-Dtype Numerical Stability,1,0.0,0,
+pandas-dev/pandas,Datetime,11,0.8181818181818182,9,49.32710648148148
+pandas-dev/pandas,Dependencies,2,1.0,2,6.573217592592592
+pandas-dev/pandas,Deprecate,13,0.7692307692307693,10,18.41808449074074
+pandas-dev/pandas,Describe/info/etc,2,1.0,2,0.8797280092592592
+pandas-dev/pandas,Docs,54,0.9074074074074074,49,6.69769675925926
+pandas-dev/pandas,Dtype Conversions,12,0.5,6,8.221707175925925
+pandas-dev/pandas,Duplicate Report,12,1.0,12,0.15092592592592594
+pandas-dev/pandas,Enhancement,36,0.7777777777777778,28,3.449571759259259
+pandas-dev/pandas,Error Reporting,5,0.8,4,22.153402777777778
+pandas-dev/pandas,ExtensionArray,4,1.0,4,75.04918402777778
+pandas-dev/pandas,ExtensionArray - New Method Request,1,1.0,1,70.54546296296296
+pandas-dev/pandas,Free Threading,1,1.0,1,25.02630787037037
+pandas-dev/pandas,Frequency,5,1.0,5,51.42353009259259
+pandas-dev/pandas,Groupby,10,0.9,9,1.4915972222222222
+pandas-dev/pandas,IO CSV,10,0.9,9,14.241400462962963
+pandas-dev/pandas,IO Data,5,1.0,5,37.173229166666665
+pandas-dev/pandas,IO Excel,5,0.4,2,253.1574074074074
+pandas-dev/pandas,IO HDF5,4,1.0,4,23.12160300925926
+pandas-dev/pandas,IO HTML,2,0.5,1,46.27159722222222
+pandas-dev/pandas,IO JSON,8,0.75,6,13.381707175925925
+pandas-dev/pandas,IO Parquet,3,1.0,3,101.54194444444444
+pandas-dev/pandas,IO SQL,3,0.6666666666666666,2,137.31978587962962
+pandas-dev/pandas,IO Stata,1,1.0,1,7.133252314814815
+pandas-dev/pandas,IO XML,2,1.0,2,204.42640046296296
+pandas-dev/pandas,Index,3,1.0,3,8.252094907407407
+pandas-dev/pandas,Indexing,12,0.6666666666666666,8,12.752528935185186
+pandas-dev/pandas,Internals,1,1.0,1,77.84386574074074
+pandas-dev/pandas,Interval,3,0.6666666666666666,2,156.77520833333335
+pandas-dev/pandas,Master Tracker,1,0.0,0,
+pandas-dev/pandas,Missing-data,14,0.7142857142857143,10,5.439965277777778
+pandas-dev/pandas,MultiIndex,3,0.3333333333333333,1,80.59747685185185
+pandas-dev/pandas,Multithreading,1,0.0,0,
+pandas-dev/pandas,NA - MaskedArrays,5,0.8,4,19.500341435185184
+pandas-dev/pandas,Needs Discussion,37,0.4864864864864865,18,52.66524305555556
+pandas-dev/pandas,Needs Info,4,1.0,4,64.9731712962963
+pandas-dev/pandas,Needs Triage,43,1.0,43,0.4860763888888889
+pandas-dev/pandas,Nested Data,1,0.0,0,
+pandas-dev/pandas,Non-Nano,4,1.0,4,12.196550925925926
+pandas-dev/pandas,Non-Unique Columns/Rows,1,1.0,1,29.768090277777777
+pandas-dev/pandas,Numeric Operations,9,0.7777777777777778,7,129.5224074074074
+pandas-dev/pandas,Output-Formatting,3,0.6666666666666666,2,119.26655092592593
+pandas-dev/pandas,Performance,21,0.9047619047619048,19,18.105787037037036
+pandas-dev/pandas,Period,6,0.6666666666666666,4,147.15149305555556
+pandas-dev/pandas,Reduction Operations,4,1.0,4,57.110920138888886
+pandas-dev/pandas,Refactor,1,1.0,1,5.125162037037037
+pandas-dev/pandas,Regression,21,1.0,21,14.999907407407408
+pandas-dev/pandas,Release,1,0.0,0,
+pandas-dev/pandas,Resample,1,0.0,0,
+pandas-dev/pandas,Reshaping,11,0.7272727272727273,8,70.9692476851852
+pandas-dev/pandas,Segfault,2,1.0,2,133.8829224537037
+pandas-dev/pandas,Series,3,0.3333333333333333,1,10.872685185185185
+pandas-dev/pandas,Sorting,5,0.8,4,9.830775462962963
+pandas-dev/pandas,Sparse,2,1.0,2,59.81912037037037
+pandas-dev/pandas,Strings,26,0.8076923076923077,21,15.754780092592593
+pandas-dev/pandas,Styler,2,1.0,2,211.4235474537037
+pandas-dev/pandas,Testing,7,0.7142857142857143,5,32.13820601851852
+pandas-dev/pandas,Timedelta,5,1.0,5,16.941481481481482
+pandas-dev/pandas,Timestamp,2,1.0,2,57.1120775462963
+pandas-dev/pandas,Timezones,2,0.5,1,9.192094907407407
+pandas-dev/pandas,Transformations,3,0.6666666666666666,2,3.5954745370370373
+pandas-dev/pandas,Typing,1,1.0,1,0.693587962962963
+pandas-dev/pandas,Upstream issue,6,1.0,6,76.47283564814815
+pandas-dev/pandas,Usage Question,9,0.8888888888888888,8,24.709629629629628
+pandas-dev/pandas,Visualization,5,0.6,3,10.73236111111111
+pandas-dev/pandas,Warnings,2,1.0,2,10.261701388888888
+pandas-dev/pandas,Web,2,0.5,1,3.7925810185185185
+pandas-dev/pandas,Window,4,0.5,2,100.00087962962962
+pandas-dev/pandas,combine/combine_first/update,1,1.0,1,10.964224537037037
+pandas-dev/pandas,duplicated,1,1.0,1,69.32310185185185
+pandas-dev/pandas,expressions,9,0.7777777777777778,7,9.20673611111111
+pandas-dev/pandas,metadata,1,1.0,1,123.18355324074074
+pandas-dev/pandas,python_scalars,1,0.0,0,
+pandas-dev/pandas,replace,1,0.0,0,
+pandas-dev/pandas,setitem-with-expansion,1,1.0,1,7.214837962962963

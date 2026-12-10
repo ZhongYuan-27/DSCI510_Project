@@ -1,0 +1,1403 @@
+﻿repo,number,labels
+pandas-dev/pandas,66105,Bug
+pandas-dev/pandas,66105,Needs Triage
+pandas-dev/pandas,66104,Bug
+pandas-dev/pandas,66104,Needs Triage
+pandas-dev/pandas,66100,Bug
+pandas-dev/pandas,66100,Needs Triage
+pandas-dev/pandas,66087,Bug
+pandas-dev/pandas,66087,Needs Triage
+pandas-dev/pandas,66080,Bug
+pandas-dev/pandas,66080,IO HTML
+pandas-dev/pandas,66069,Bug
+pandas-dev/pandas,66069,Strings
+pandas-dev/pandas,66054,Duplicate Report
+pandas-dev/pandas,66050,Bug
+pandas-dev/pandas,66050,Missing-data
+pandas-dev/pandas,66050,Constructors
+pandas-dev/pandas,66038,Enhancement
+pandas-dev/pandas,66038,Typing
+pandas-dev/pandas,66038,Closing Candidate
+pandas-dev/pandas,66035,Duplicate Report
+pandas-dev/pandas,66017,Duplicate Report
+pandas-dev/pandas,66012,Bug
+pandas-dev/pandas,66012,Duplicate Report
+pandas-dev/pandas,66009,Bug
+pandas-dev/pandas,66009,Indexing
+pandas-dev/pandas,66009,Closing Candidate
+pandas-dev/pandas,65989,Missing-data
+pandas-dev/pandas,65989,Categorical
+pandas-dev/pandas,65915,Bug
+pandas-dev/pandas,65915,Visualization
+pandas-dev/pandas,65915,Needs Discussion
+pandas-dev/pandas,65914,Bug
+pandas-dev/pandas,65914,Groupby
+pandas-dev/pandas,65911,Testing
+pandas-dev/pandas,65911,Deprecate
+pandas-dev/pandas,65908,Build
+pandas-dev/pandas,65908,Warnings
+pandas-dev/pandas,65908,Arrow
+pandas-dev/pandas,65905,IO JSON
+pandas-dev/pandas,65904,IO JSON
+pandas-dev/pandas,65903,IO JSON
+pandas-dev/pandas,65899,Bug
+pandas-dev/pandas,65899,Reshaping
+pandas-dev/pandas,65895,Build
+pandas-dev/pandas,65895,Needs Info
+pandas-dev/pandas,65894,Bug
+pandas-dev/pandas,65894,Datetime
+pandas-dev/pandas,65894,Arrow
+pandas-dev/pandas,65892,Bug
+pandas-dev/pandas,65892,Missing-data
+pandas-dev/pandas,65892,Strings
+pandas-dev/pandas,65892,replace
+pandas-dev/pandas,65891,Docs
+pandas-dev/pandas,65889,Bug
+pandas-dev/pandas,65889,Duplicate Report
+pandas-dev/pandas,65881,Frequency
+pandas-dev/pandas,65881,Deprecate
+pandas-dev/pandas,65881,Needs Discussion
+pandas-dev/pandas,65877,Deprecate
+pandas-dev/pandas,65877,Needs Discussion
+pandas-dev/pandas,65877,Constructors
+pandas-dev/pandas,65870,Bug
+pandas-dev/pandas,65870,Duplicate Report
+pandas-dev/pandas,65870,Constructors
+pandas-dev/pandas,65870,Copy / view semantics
+pandas-dev/pandas,65868,Bug
+pandas-dev/pandas,65868,IO JSON
+pandas-dev/pandas,65868,Deprecate
+pandas-dev/pandas,65863,Enhancement
+pandas-dev/pandas,65863,Datetime
+pandas-dev/pandas,65857,Web
+pandas-dev/pandas,65838,Bug
+pandas-dev/pandas,65838,Duplicate Report
+pandas-dev/pandas,65837,Performance
+pandas-dev/pandas,65837,Regression
+pandas-dev/pandas,65837,Strings
+pandas-dev/pandas,65837,Sorting
+pandas-dev/pandas,65834,Build
+pandas-dev/pandas,65833,Bug
+pandas-dev/pandas,65833,Series
+pandas-dev/pandas,65833,Sorting
+pandas-dev/pandas,65813,Docs
+pandas-dev/pandas,65810,Bug
+pandas-dev/pandas,65810,Needs Triage
+pandas-dev/pandas,65805,Bug
+pandas-dev/pandas,65805,Dtype Conversions
+pandas-dev/pandas,65805,Numeric Operations
+pandas-dev/pandas,65804,Bug
+pandas-dev/pandas,65804,Duplicate Report
+pandas-dev/pandas,65778,Bug
+pandas-dev/pandas,65778,IO Data
+pandas-dev/pandas,65770,Bug
+pandas-dev/pandas,65770,Testing
+pandas-dev/pandas,65770,Error Reporting
+pandas-dev/pandas,65765,Bug
+pandas-dev/pandas,65765,Reshaping
+pandas-dev/pandas,65740,Bug
+pandas-dev/pandas,65740,Resample
+pandas-dev/pandas,65737,Docs
+pandas-dev/pandas,65735,Bug
+pandas-dev/pandas,65735,Dtype Conversions
+pandas-dev/pandas,65735,Needs Discussion
+pandas-dev/pandas,65735,Apply
+pandas-dev/pandas,65734,Docs
+pandas-dev/pandas,65730,CI
+pandas-dev/pandas,65712,API Design
+pandas-dev/pandas,65712,Timezones
+pandas-dev/pandas,65712,Needs Discussion
+pandas-dev/pandas,65710,Bug
+pandas-dev/pandas,65710,Missing-data
+pandas-dev/pandas,65710,NA - MaskedArrays
+pandas-dev/pandas,65710,Reduction Operations
+pandas-dev/pandas,65700,Bug
+pandas-dev/pandas,65690,Bug
+pandas-dev/pandas,65690,CI
+pandas-dev/pandas,65685,Bug
+pandas-dev/pandas,65685,Index
+pandas-dev/pandas,65684,Enhancement
+pandas-dev/pandas,65684,Needs Triage
+pandas-dev/pandas,65676,Bug
+pandas-dev/pandas,65676,Needs Discussion
+pandas-dev/pandas,65676,Copy / view semantics
+pandas-dev/pandas,65676,Closing Candidate
+pandas-dev/pandas,65664,Bug
+pandas-dev/pandas,65664,expressions
+pandas-dev/pandas,65664,Copy / view semantics
+pandas-dev/pandas,65654,Bug
+pandas-dev/pandas,65654,Reshaping
+pandas-dev/pandas,65652,Performance
+pandas-dev/pandas,65652,IO SQL
+pandas-dev/pandas,65649,Bug
+pandas-dev/pandas,65649,Testing
+pandas-dev/pandas,65649,Needs Discussion
+pandas-dev/pandas,65608,Regression
+pandas-dev/pandas,65608,Numeric Operations
+pandas-dev/pandas,65608,Timedelta
+pandas-dev/pandas,65588,Bug
+pandas-dev/pandas,65588,expressions
+pandas-dev/pandas,65588,Non-Unique Columns/Rows
+pandas-dev/pandas,65553,Enhancement
+pandas-dev/pandas,65553,Error Reporting
+pandas-dev/pandas,65553,Needs Discussion
+pandas-dev/pandas,65553,Closing Candidate
+pandas-dev/pandas,65550,Bug
+pandas-dev/pandas,65550,Groupby
+pandas-dev/pandas,65550,Dtype Conversions
+pandas-dev/pandas,65550,NA - MaskedArrays
+pandas-dev/pandas,65550,Transformations
+pandas-dev/pandas,65524,Bug
+pandas-dev/pandas,65524,IO Excel
+pandas-dev/pandas,65524,Arrow
+pandas-dev/pandas,65518,Bug
+pandas-dev/pandas,65518,Duplicate Report
+pandas-dev/pandas,65500,Bug
+pandas-dev/pandas,65500,Datetime
+pandas-dev/pandas,65500,Missing-data
+pandas-dev/pandas,65500,Reduction Operations
+pandas-dev/pandas,65483,Bug
+pandas-dev/pandas,65483,Upstream issue
+pandas-dev/pandas,65483,Arrow
+pandas-dev/pandas,65478,Missing-data
+pandas-dev/pandas,65478,Sparse
+pandas-dev/pandas,65478,API - Consistency
+pandas-dev/pandas,65478,Reduction Operations
+pandas-dev/pandas,65472,Docs
+pandas-dev/pandas,65472,Needs Discussion
+pandas-dev/pandas,65472,Closing Candidate
+pandas-dev/pandas,65469,Regression
+pandas-dev/pandas,65462,IO CSV
+pandas-dev/pandas,65462,Dependencies
+pandas-dev/pandas,65458,Bug
+pandas-dev/pandas,65458,Algos
+pandas-dev/pandas,65452,Indexing
+pandas-dev/pandas,65452,Master Tracker
+pandas-dev/pandas,65452,Needs Discussion
+pandas-dev/pandas,65446,Bug
+pandas-dev/pandas,65446,Indexing
+pandas-dev/pandas,65446,Copy / view semantics
+pandas-dev/pandas,65419,Bug
+pandas-dev/pandas,65419,Indexing
+pandas-dev/pandas,65408,Bug
+pandas-dev/pandas,65408,Numeric Operations
+pandas-dev/pandas,65408,Needs Info
+pandas-dev/pandas,65393,Performance
+pandas-dev/pandas,65382,Performance
+pandas-dev/pandas,65382,Internals
+pandas-dev/pandas,65381,Datetime
+pandas-dev/pandas,65381,Performance
+pandas-dev/pandas,65381,API Design
+pandas-dev/pandas,65381,Needs Discussion
+pandas-dev/pandas,65380,Datetime
+pandas-dev/pandas,65380,Performance
+pandas-dev/pandas,65375,Usage Question
+pandas-dev/pandas,65373,Bug
+pandas-dev/pandas,65373,Reduction Operations
+pandas-dev/pandas,65369,Docs
+pandas-dev/pandas,65369,Dtype Conversions
+pandas-dev/pandas,65361,Enhancement
+pandas-dev/pandas,65361,CI
+pandas-dev/pandas,65357,Bug
+pandas-dev/pandas,65357,expressions
+pandas-dev/pandas,65345,Bug
+pandas-dev/pandas,65345,Missing-data
+pandas-dev/pandas,65345,Regression
+pandas-dev/pandas,65345,Arrow
+pandas-dev/pandas,65333,Bug
+pandas-dev/pandas,65333,Timestamp
+pandas-dev/pandas,65333,combine/combine_first/update
+pandas-dev/pandas,65326,Indexing
+pandas-dev/pandas,65326,API Design
+pandas-dev/pandas,65326,MultiIndex
+pandas-dev/pandas,65324,API Design
+pandas-dev/pandas,65324,MultiIndex
+pandas-dev/pandas,65324,Needs Discussion
+pandas-dev/pandas,65320,Docs
+pandas-dev/pandas,65320,API Design
+pandas-dev/pandas,65320,duplicated
+pandas-dev/pandas,65320,Change Default Keyword/Option Request
+pandas-dev/pandas,65315,Bug
+pandas-dev/pandas,65315,ExtensionArray
+pandas-dev/pandas,65315,Index
+pandas-dev/pandas,65308,Usage Question
+pandas-dev/pandas,65252,Build
+pandas-dev/pandas,65252,Upstream issue
+pandas-dev/pandas,65249,Enhancement
+pandas-dev/pandas,65249,Reshaping
+pandas-dev/pandas,65249,Needs Discussion
+pandas-dev/pandas,65249,Needs Info
+pandas-dev/pandas,65237,Bug
+pandas-dev/pandas,65237,IO CSV
+pandas-dev/pandas,65237,NA - MaskedArrays
+pandas-dev/pandas,65227,Bug
+pandas-dev/pandas,65227,IO CSV
+pandas-dev/pandas,65227,NA - MaskedArrays
+pandas-dev/pandas,65223,Missing-data
+pandas-dev/pandas,65223,Usage Question
+pandas-dev/pandas,65220,Bug
+pandas-dev/pandas,65220,Numeric Operations
+pandas-dev/pandas,65220,Strings
+pandas-dev/pandas,65218,Bug
+pandas-dev/pandas,65218,Apply
+pandas-dev/pandas,65213,Build
+pandas-dev/pandas,65210,Bug
+pandas-dev/pandas,65210,Index
+pandas-dev/pandas,65190,Enhancement
+pandas-dev/pandas,65190,IO CSV
+pandas-dev/pandas,65190,Closing Candidate
+pandas-dev/pandas,65160,Performance
+pandas-dev/pandas,65160,Reshaping
+pandas-dev/pandas,65150,Regression
+pandas-dev/pandas,65150,Timedelta
+pandas-dev/pandas,65150,Non-Nano
+pandas-dev/pandas,65140,Bug
+pandas-dev/pandas,65140,Groupby
+pandas-dev/pandas,65122,Enhancement
+pandas-dev/pandas,65122,Closing Candidate
+pandas-dev/pandas,65122,Describe/info/etc
+pandas-dev/pandas,65118,Indexing
+pandas-dev/pandas,65118,Regression
+pandas-dev/pandas,65118,MultiIndex
+pandas-dev/pandas,65112,Bug
+pandas-dev/pandas,65112,Regression
+pandas-dev/pandas,65112,Strings
+pandas-dev/pandas,65112,Arrow
+pandas-dev/pandas,65100,Bug
+pandas-dev/pandas,65100,Groupby
+pandas-dev/pandas,65100,Categorical
+pandas-dev/pandas,65068,Docs
+pandas-dev/pandas,65068,Needs Triage
+pandas-dev/pandas,65065,Bug
+pandas-dev/pandas,65065,Needs Triage
+pandas-dev/pandas,65062,Docs
+pandas-dev/pandas,65062,Needs Triage
+pandas-dev/pandas,65050,Docs
+pandas-dev/pandas,65050,Window
+pandas-dev/pandas,65047,Enhancement
+pandas-dev/pandas,65047,IO JSON
+pandas-dev/pandas,65034,Bug
+pandas-dev/pandas,65034,IO JSON
+pandas-dev/pandas,65034,Arrow
+pandas-dev/pandas,65003,Performance
+pandas-dev/pandas,65003,Arrow
+pandas-dev/pandas,65003,setitem-with-expansion
+pandas-dev/pandas,65000,Bug
+pandas-dev/pandas,65000,Needs Triage
+pandas-dev/pandas,64994,Docs
+pandas-dev/pandas,64994,Needs Triage
+pandas-dev/pandas,64980,Bug
+pandas-dev/pandas,64980,Visualization
+pandas-dev/pandas,64979,IO XML
+pandas-dev/pandas,64978,Bug
+pandas-dev/pandas,64978,Timezones
+pandas-dev/pandas,64978,IO Parquet
+pandas-dev/pandas,64977,Bug
+pandas-dev/pandas,64977,ExtensionArray - New Method Request
+pandas-dev/pandas,64969,Bug
+pandas-dev/pandas,64969,Numeric Operations
+pandas-dev/pandas,64969,ExtensionArray
+pandas-dev/pandas,64968,Bug
+pandas-dev/pandas,64968,Strings
+pandas-dev/pandas,64968,Arrow
+pandas-dev/pandas,64941,Bug
+pandas-dev/pandas,64941,Strings
+pandas-dev/pandas,64941,Arrow
+pandas-dev/pandas,64938,Period
+pandas-dev/pandas,64938,Deprecate
+pandas-dev/pandas,64915,Enhancement
+pandas-dev/pandas,64915,Reshaping
+pandas-dev/pandas,64915,Needs Discussion
+pandas-dev/pandas,64915,Closing Candidate
+pandas-dev/pandas,64910,Docs
+pandas-dev/pandas,64910,Arrow
+pandas-dev/pandas,64910,Accessors
+pandas-dev/pandas,64889,Bug
+pandas-dev/pandas,64889,Indexing
+pandas-dev/pandas,64889,Nested Data
+pandas-dev/pandas,64889,Arrow
+pandas-dev/pandas,64888,Build
+pandas-dev/pandas,64888,Needs Triage
+pandas-dev/pandas,64885,CI
+pandas-dev/pandas,64884,Build
+pandas-dev/pandas,64884,Performance
+pandas-dev/pandas,64884,Needs Discussion
+pandas-dev/pandas,64884,Closing Candidate
+pandas-dev/pandas,64883,Performance
+pandas-dev/pandas,64872,API Design
+pandas-dev/pandas,64872,Strings
+pandas-dev/pandas,64872,Arrow
+pandas-dev/pandas,64866,Docs
+pandas-dev/pandas,64847,CI
+pandas-dev/pandas,64844,Docs
+pandas-dev/pandas,64844,Usage Question
+pandas-dev/pandas,64844,Constructors
+pandas-dev/pandas,64841,Enhancement
+pandas-dev/pandas,64841,Needs Triage
+pandas-dev/pandas,64834,Regression
+pandas-dev/pandas,64834,Frequency
+pandas-dev/pandas,64828,Regression
+pandas-dev/pandas,64828,Timedelta
+pandas-dev/pandas,64828,Non-Nano
+pandas-dev/pandas,64825,Bug
+pandas-dev/pandas,64825,Reshaping
+pandas-dev/pandas,64825,Interval
+pandas-dev/pandas,64824,Bug
+pandas-dev/pandas,64824,Output-Formatting
+pandas-dev/pandas,64819,Visualization
+pandas-dev/pandas,64819,Regression
+pandas-dev/pandas,64750,Docs
+pandas-dev/pandas,64749,Indexing
+pandas-dev/pandas,64749,Regression
+pandas-dev/pandas,64747,Usage Question
+pandas-dev/pandas,64747,Needs Triage
+pandas-dev/pandas,64744,Bug
+pandas-dev/pandas,64744,Needs Triage
+pandas-dev/pandas,64738,Enhancement
+pandas-dev/pandas,64738,Apply
+pandas-dev/pandas,64738,Closing Candidate
+pandas-dev/pandas,64737,Bug
+pandas-dev/pandas,64737,Dtype Conversions
+pandas-dev/pandas,64737,Conditionals
+pandas-dev/pandas,64733,Output-Formatting
+pandas-dev/pandas,64713,Bug
+pandas-dev/pandas,64713,Needs Triage
+pandas-dev/pandas,64711,Docs
+pandas-dev/pandas,64711,metadata
+pandas-dev/pandas,64711,Copy / view semantics
+pandas-dev/pandas,64703,Docs
+pandas-dev/pandas,64703,Needs Discussion
+pandas-dev/pandas,64703,Web
+pandas-dev/pandas,64702,Bug
+pandas-dev/pandas,64702,Dtype Conversions
+pandas-dev/pandas,64702,Strings
+pandas-dev/pandas,64702,Arrow
+pandas-dev/pandas,64681,Docs
+pandas-dev/pandas,64663,Bug
+pandas-dev/pandas,64663,Styler
+pandas-dev/pandas,64657,Bug
+pandas-dev/pandas,64657,Regression
+pandas-dev/pandas,64657,Strings
+pandas-dev/pandas,64656,Bug
+pandas-dev/pandas,64656,Needs Triage
+pandas-dev/pandas,64655,Bug
+pandas-dev/pandas,64655,Regression
+pandas-dev/pandas,64655,IO CSV
+pandas-dev/pandas,64650,Docs
+pandas-dev/pandas,64633,Docs
+pandas-dev/pandas,64627,Enhancement
+pandas-dev/pandas,64627,Needs Discussion
+pandas-dev/pandas,64627,expressions
+pandas-dev/pandas,64622,Docs
+pandas-dev/pandas,64604,Bug
+pandas-dev/pandas,64604,Testing
+pandas-dev/pandas,64604,IO HDF5
+pandas-dev/pandas,64604,Needs Info
+pandas-dev/pandas,64597,Deprecate
+pandas-dev/pandas,64597,Dependencies
+pandas-dev/pandas,64588,Enhancement
+pandas-dev/pandas,64588,Missing-data
+pandas-dev/pandas,64588,Needs Discussion
+pandas-dev/pandas,64584,Docs
+pandas-dev/pandas,64578,Bug
+pandas-dev/pandas,64578,Constructors
+pandas-dev/pandas,64578,Arrow
+pandas-dev/pandas,64560,API Design
+pandas-dev/pandas,64560,Strings
+pandas-dev/pandas,64560,Needs Discussion
+pandas-dev/pandas,64555,Performance
+pandas-dev/pandas,64555,IO Stata
+pandas-dev/pandas,64546,Bug
+pandas-dev/pandas,64546,Visualization
+pandas-dev/pandas,64528,Enhancement
+pandas-dev/pandas,64528,Testing
+pandas-dev/pandas,64528,Needs Discussion
+pandas-dev/pandas,64524,Bug
+pandas-dev/pandas,64524,IO HTML
+pandas-dev/pandas,64511,Bug
+pandas-dev/pandas,64511,Duplicate Report
+pandas-dev/pandas,64511,Strings
+pandas-dev/pandas,64511,Arrow
+pandas-dev/pandas,64460,Output-Formatting
+pandas-dev/pandas,64460,Deprecate
+pandas-dev/pandas,64460,Needs Discussion
+pandas-dev/pandas,64458,Docs
+pandas-dev/pandas,64454,Performance
+pandas-dev/pandas,64454,Benchmark
+pandas-dev/pandas,64454,Closing Candidate
+pandas-dev/pandas,64450,API Design
+pandas-dev/pandas,64450,ExtensionArray
+pandas-dev/pandas,64446,Docs
+pandas-dev/pandas,64446,Needs Triage
+pandas-dev/pandas,64429,Performance
+pandas-dev/pandas,64429,Strings
+pandas-dev/pandas,64429,Arrow
+pandas-dev/pandas,64428,Bug
+pandas-dev/pandas,64428,Numeric Operations
+pandas-dev/pandas,64419,Docs
+pandas-dev/pandas,64395,IO CSV
+pandas-dev/pandas,64395,Deprecate
+pandas-dev/pandas,64395,Needs Discussion
+pandas-dev/pandas,64394,Docs
+pandas-dev/pandas,64393,Bug
+pandas-dev/pandas,64393,Numeric Operations
+pandas-dev/pandas,64393,Strings
+pandas-dev/pandas,64393,Arrow
+pandas-dev/pandas,64391,Usage Question
+pandas-dev/pandas,64391,expressions
+pandas-dev/pandas,64383,Bug
+pandas-dev/pandas,64383,Sorting
+pandas-dev/pandas,64381,Docs
+pandas-dev/pandas,64363,Datetime
+pandas-dev/pandas,64363,Performance
+pandas-dev/pandas,64349,Arrow
+pandas-dev/pandas,64345,Multithreading
+pandas-dev/pandas,64337,Bug
+pandas-dev/pandas,64337,IO SQL
+pandas-dev/pandas,64322,Missing-data
+pandas-dev/pandas,64322,Regression
+pandas-dev/pandas,64320,Bug
+pandas-dev/pandas,64320,Strings
+pandas-dev/pandas,64320,Arrow
+pandas-dev/pandas,64310,Regression
+pandas-dev/pandas,64310,IO HDF5
+pandas-dev/pandas,64310,Non-Nano
+pandas-dev/pandas,64308,Enhancement
+pandas-dev/pandas,64308,Needs Discussion
+pandas-dev/pandas,64308,expressions
+pandas-dev/pandas,64303,Performance
+pandas-dev/pandas,64303,Describe/info/etc
+pandas-dev/pandas,64300,Enhancement
+pandas-dev/pandas,64300,Visualization
+pandas-dev/pandas,64298,IO Parquet
+pandas-dev/pandas,64298,Closing Candidate
+pandas-dev/pandas,64298,Upstream issue
+pandas-dev/pandas,64297,Bug
+pandas-dev/pandas,64297,Interval
+pandas-dev/pandas,64297,NA - MaskedArrays
+pandas-dev/pandas,64281,Bug
+pandas-dev/pandas,64281,Needs Triage
+pandas-dev/pandas,64280,Bug
+pandas-dev/pandas,64280,Error Reporting
+pandas-dev/pandas,64280,Constructors
+pandas-dev/pandas,64272,Build
+pandas-dev/pandas,64272,Closing Candidate
+pandas-dev/pandas,64271,Bug
+pandas-dev/pandas,64271,Needs Triage
+pandas-dev/pandas,64267,Bug
+pandas-dev/pandas,64267,expressions
+pandas-dev/pandas,64266,Enhancement
+pandas-dev/pandas,64266,python_scalars
+pandas-dev/pandas,64263,Enhancement
+pandas-dev/pandas,64263,Closing Candidate
+pandas-dev/pandas,64255,Enhancement
+pandas-dev/pandas,64255,Series
+pandas-dev/pandas,64255,Sorting
+pandas-dev/pandas,64253,Bug
+pandas-dev/pandas,64253,Reshaping
+pandas-dev/pandas,64253,Frequency
+pandas-dev/pandas,64252,Bug
+pandas-dev/pandas,64252,Datetime
+pandas-dev/pandas,64250,Datetime
+pandas-dev/pandas,64250,Indexing
+pandas-dev/pandas,64250,Performance
+pandas-dev/pandas,64241,Period
+pandas-dev/pandas,64241,Needs Discussion
+pandas-dev/pandas,64241,API - Consistency
+pandas-dev/pandas,64240,Bug
+pandas-dev/pandas,64240,Needs Triage
+pandas-dev/pandas,64239,Dtype Conversions
+pandas-dev/pandas,64239,API Design
+pandas-dev/pandas,64239,Closing Candidate
+pandas-dev/pandas,64239,Arrow
+pandas-dev/pandas,64238,Bug
+pandas-dev/pandas,64238,Dtype Conversions
+pandas-dev/pandas,64238,Needs Discussion
+pandas-dev/pandas,64238,Arrow
+pandas-dev/pandas,64229,Performance
+pandas-dev/pandas,64229,Needs Triage
+pandas-dev/pandas,64227,Period
+pandas-dev/pandas,64227,Needs Discussion
+pandas-dev/pandas,64227,API - Consistency
+pandas-dev/pandas,64224,Docs
+pandas-dev/pandas,64224,Regression
+pandas-dev/pandas,64223,Docs
+pandas-dev/pandas,64219,Docs
+pandas-dev/pandas,64219,Needs Triage
+pandas-dev/pandas,64214,Docs
+pandas-dev/pandas,64214,Deprecate
+pandas-dev/pandas,64214,Closing Candidate
+pandas-dev/pandas,64208,Bug
+pandas-dev/pandas,64208,Testing
+pandas-dev/pandas,64207,Deprecate
+pandas-dev/pandas,64198,Bug
+pandas-dev/pandas,64198,IO Excel
+pandas-dev/pandas,64196,Bug
+pandas-dev/pandas,64196,Period
+pandas-dev/pandas,64196,Interval
+pandas-dev/pandas,64192,Docs
+pandas-dev/pandas,64192,Needs Triage
+pandas-dev/pandas,64188,Bug
+pandas-dev/pandas,64188,IO JSON
+pandas-dev/pandas,64184,Bug
+pandas-dev/pandas,64184,Dtype Conversions
+pandas-dev/pandas,64180,Bug
+pandas-dev/pandas,64180,IO HDF5
+pandas-dev/pandas,64180,Strings
+pandas-dev/pandas,64174,Period
+pandas-dev/pandas,64174,Deprecate
+pandas-dev/pandas,64174,Needs Discussion
+pandas-dev/pandas,64173,API Design
+pandas-dev/pandas,64173,Numeric Operations
+pandas-dev/pandas,64173,Timedelta
+pandas-dev/pandas,64173,Period
+pandas-dev/pandas,64172,Docs
+pandas-dev/pandas,64152,Deprecate
+pandas-dev/pandas,64152,Needs Discussion
+pandas-dev/pandas,64152,Apply
+pandas-dev/pandas,64150,Bug
+pandas-dev/pandas,64150,Reshaping
+pandas-dev/pandas,64146,Performance
+pandas-dev/pandas,64146,Needs Triage
+pandas-dev/pandas,64144,Docs
+pandas-dev/pandas,64144,Needs Triage
+pandas-dev/pandas,64141,Datetime
+pandas-dev/pandas,64141,Warnings
+pandas-dev/pandas,64129,Bug
+pandas-dev/pandas,64129,Duplicate Report
+pandas-dev/pandas,64126,Indexing
+pandas-dev/pandas,64126,Performance
+pandas-dev/pandas,64123,Bug
+pandas-dev/pandas,64123,Strings
+pandas-dev/pandas,64123,Arrow
+pandas-dev/pandas,64107,Numeric Operations
+pandas-dev/pandas,64094,Docs
+pandas-dev/pandas,64094,IO Data
+pandas-dev/pandas,64074,Enhancement
+pandas-dev/pandas,64074,Missing-data
+pandas-dev/pandas,64070,Enhancement
+pandas-dev/pandas,64070,expressions
+pandas-dev/pandas,64069,Docs
+pandas-dev/pandas,64069,Needs Triage
+pandas-dev/pandas,64060,Bug
+pandas-dev/pandas,64060,Arrow
+pandas-dev/pandas,64056,Docs
+pandas-dev/pandas,64055,Bug
+pandas-dev/pandas,64055,Needs Triage
+pandas-dev/pandas,64054,Enhancement
+pandas-dev/pandas,64054,IO Excel
+pandas-dev/pandas,64047,Bug
+pandas-dev/pandas,64047,Duplicate Report
+pandas-dev/pandas,64044,Bug
+pandas-dev/pandas,64044,Regression
+pandas-dev/pandas,64044,Timedelta
+pandas-dev/pandas,64038,Enhancement
+pandas-dev/pandas,64038,Reshaping
+pandas-dev/pandas,64038,Needs Discussion
+pandas-dev/pandas,64038,Closing Candidate
+pandas-dev/pandas,64037,Usage Question
+pandas-dev/pandas,64037,Strings
+pandas-dev/pandas,64028,Docs
+pandas-dev/pandas,64028,Needs Discussion
+pandas-dev/pandas,64028,Closing Candidate
+pandas-dev/pandas,64023,Bug
+pandas-dev/pandas,64023,Segfault
+pandas-dev/pandas,64012,Datetime
+pandas-dev/pandas,64012,Usage Question
+pandas-dev/pandas,64011,Docs
+pandas-dev/pandas,64011,Needs Triage
+pandas-dev/pandas,64007,Bug
+pandas-dev/pandas,64007,IO Parquet
+pandas-dev/pandas,64007,Closing Candidate
+pandas-dev/pandas,64007,Upstream issue
+pandas-dev/pandas,64006,Bug
+pandas-dev/pandas,64006,IO HDF5
+pandas-dev/pandas,64006,Non-Nano
+pandas-dev/pandas,64005,Enhancement
+pandas-dev/pandas,64005,Dtype Conversions
+pandas-dev/pandas,64002,Enhancement
+pandas-dev/pandas,64002,Refactor
+pandas-dev/pandas,64002,Needs Triage
+pandas-dev/pandas,63993,Bug
+pandas-dev/pandas,63993,Indexing
+pandas-dev/pandas,63993,Regression
+pandas-dev/pandas,63991,Docs
+pandas-dev/pandas,63991,Needs Triage
+pandas-dev/pandas,63990,Docs
+pandas-dev/pandas,63967,Performance
+pandas-dev/pandas,63967,Frequency
+pandas-dev/pandas,63957,Enhancement
+pandas-dev/pandas,63957,Groupby
+pandas-dev/pandas,63957,Apply
+pandas-dev/pandas,63939,Bug
+pandas-dev/pandas,63939,expressions
+pandas-dev/pandas,63938,Bug
+pandas-dev/pandas,63938,Dtype Conversions
+pandas-dev/pandas,63938,Cross-Dtype Numerical Stability
+pandas-dev/pandas,63936,Bug
+pandas-dev/pandas,63936,Copy / view semantics
+pandas-dev/pandas,63935,Bug
+pandas-dev/pandas,63935,Strings
+pandas-dev/pandas,63921,Bug
+pandas-dev/pandas,63921,Needs Triage
+pandas-dev/pandas,63920,Bug
+pandas-dev/pandas,63920,Groupby
+pandas-dev/pandas,63920,Missing-data
+pandas-dev/pandas,63920,Regression
+pandas-dev/pandas,63920,Categorical
+pandas-dev/pandas,63913,Bug
+pandas-dev/pandas,63913,Groupby
+pandas-dev/pandas,63913,Missing-data
+pandas-dev/pandas,63904,Bug
+pandas-dev/pandas,63904,Needs Triage
+pandas-dev/pandas,63903,Bug
+pandas-dev/pandas,63903,Dtype Conversions
+pandas-dev/pandas,63903,Apply
+pandas-dev/pandas,63901,Regression
+pandas-dev/pandas,63901,Strings
+pandas-dev/pandas,63901,Arrow
+pandas-dev/pandas,63899,Bug
+pandas-dev/pandas,63899,Copy / view semantics
+pandas-dev/pandas,63889,Bug
+pandas-dev/pandas,63889,IO Data
+pandas-dev/pandas,63889,Regression
+pandas-dev/pandas,63879,Bug
+pandas-dev/pandas,63879,Constructors
+pandas-dev/pandas,63876,Bug
+pandas-dev/pandas,63876,Strings
+pandas-dev/pandas,63876,ExtensionArray
+pandas-dev/pandas,63863,Enhancement
+pandas-dev/pandas,63863,Closing Candidate
+pandas-dev/pandas,63855,Bug
+pandas-dev/pandas,63855,Window
+pandas-dev/pandas,63842,Bug
+pandas-dev/pandas,63842,Strings
+pandas-dev/pandas,63842,Conditionals
+pandas-dev/pandas,63833,Release
+pandas-dev/pandas,63832,Bug
+pandas-dev/pandas,63832,Strings
+pandas-dev/pandas,63832,Arrow
+pandas-dev/pandas,63830,Bug
+pandas-dev/pandas,63830,IO Excel
+pandas-dev/pandas,63830,Arrow
+pandas-dev/pandas,63818,Docs
+pandas-dev/pandas,63818,Reshaping
+pandas-dev/pandas,63811,Docs
+pandas-dev/pandas,63811,Needs Triage
+pandas-dev/pandas,63810,Docs
+pandas-dev/pandas,63804,Build
+pandas-dev/pandas,63803,Testing
+pandas-dev/pandas,63803,Strings
+pandas-dev/pandas,63794,Docs
+pandas-dev/pandas,63794,Needs Triage
+pandas-dev/pandas,63791,Bug
+pandas-dev/pandas,63791,Frequency
+pandas-dev/pandas,63790,Bug
+pandas-dev/pandas,63790,Groupby
+pandas-dev/pandas,63790,Apply
+pandas-dev/pandas,63787,Bug
+pandas-dev/pandas,63787,IO CSV
+pandas-dev/pandas,63774,Bug
+pandas-dev/pandas,63774,IO Data
+pandas-dev/pandas,63769,Bug
+pandas-dev/pandas,63769,Groupby
+pandas-dev/pandas,63769,Apply
+pandas-dev/pandas,63769,Window
+pandas-dev/pandas,63767,Docs
+pandas-dev/pandas,63757,Datetime
+pandas-dev/pandas,63757,Usage Question
+pandas-dev/pandas,63757,IO CSV
+pandas-dev/pandas,63745,Bug
+pandas-dev/pandas,63745,Error Reporting
+pandas-dev/pandas,63745,Arrow
+pandas-dev/pandas,63742,Groupby
+pandas-dev/pandas,63742,Performance
+pandas-dev/pandas,63742,Apply
+pandas-dev/pandas,63739,Bug
+pandas-dev/pandas,63739,Strings
+pandas-dev/pandas,63739,Arrow
+pandas-dev/pandas,63735,Bug
+pandas-dev/pandas,63735,Upstream issue
+pandas-dev/pandas,63735,Sorting
+pandas-dev/pandas,63732,Bug
+pandas-dev/pandas,63732,Missing-data
+pandas-dev/pandas,63712,Enhancement
+pandas-dev/pandas,63712,Needs Discussion
+pandas-dev/pandas,63712,Styler
+pandas-dev/pandas,63712,Closing Candidate
+pandas-dev/pandas,63708,Bug
+pandas-dev/pandas,63708,IO Data
+pandas-dev/pandas,63708,Upstream issue
+pandas-dev/pandas,63708,Arrow
+pandas-dev/pandas,63701,Build
+pandas-dev/pandas,63687,Enhancement
+pandas-dev/pandas,63687,Timestamp
+pandas-dev/pandas,63686,Bug
+pandas-dev/pandas,63686,Needs Triage
+pandas-dev/pandas,63685,Bug
+pandas-dev/pandas,63685,Free Threading
+pandas-dev/pandas,63684,Enhancement
+pandas-dev/pandas,63684,IO Excel
+pandas-dev/pandas,63684,Needs Discussion
+pandas-dev/pandas,63683,Strings
+pandas-dev/pandas,63683,API - Consistency
+pandas-dev/pandas,63681,Bug
+pandas-dev/pandas,63681,Needs Triage
+pandas-dev/pandas,63668,Docs
+pandas-dev/pandas,63668,Needs Triage
+pandas-dev/pandas,63668,IO XML
+pandas-dev/pandas,63650,Bug
+pandas-dev/pandas,63650,Needs Discussion
+pandas-dev/pandas,63650,Segfault
+pandas-dev/pandas,63649,Build
+pandas-dev/pandas,63649,Docs
+pandas-dev/pandas,63640,Bug
+pandas-dev/pandas,63640,Build
+pandas-dev/pandas,63636,Enhancement
+pandas-dev/pandas,63636,Transformations
+pandas-dev/pandas,63633,Docs
+pandas-dev/pandas,63633,CI
+pandas-dev/pandas,63633,Needs Discussion
+pandas-dev/pandas,63630,Bug
+pandas-dev/pandas,63630,IO CSV
+pandas-dev/pandas,63608,Docs
+pandas-dev/pandas,63608,Needs Discussion
+pandas-dev/pandas,63604,Bug
+pandas-dev/pandas,63604,Needs Triage
+pandas-dev/pandas,63603,Enhancement
+pandas-dev/pandas,63603,Needs Triage
+pandas-dev/pandas,63599,Enhancement
+pandas-dev/pandas,63599,Error Reporting
+pandas-dev/pandas,63599,IO CSV
+pandas-dev/pandas,63592,Docs
+pandas-dev/pandas,63581,Bug
+pandas-dev/pandas,63581,Sparse
+pandas-dev/pandas,63581,Closing Candidate
+pandas-dev/pandas,63574,Bug
+pandas-dev/pandas,63574,IO SQL
+pandas-dev/pandas,63572,Bug
+pandas-dev/pandas,63572,IO JSON
+pandas-dev/pandas,63567,Bug
+pandas-dev/pandas,63567,Needs Triage
+pandas-dev/pandas,63559,Deprecate
+pandas-dev/pandas,63559,Needs Discussion
+pandas-dev/pandas,63559,Series
+pandas-dev/pandas,63559,Transformations
+pandas-dev/pandas,63557,Enhancement
+pandas-dev/pandas,63557,Indexing
+pandas-dev/pandas,63555,Docs
+pandas-dev/pandas,63555,Needs Triage
+pandas-dev/pandas,63553,Docs
+pandas-dev/pandas,63553,Needs Triage
+pandas-dev/pandas,63551,Enhancement
+pandas-dev/pandas,63551,Needs Discussion
+pandas-dev/pandas,63551,Window
+pandas-dev/pandas,63540,Docs
+numpy/numpy,31814,00 - Bug
+numpy/numpy,31814,06 - Regression
+numpy/numpy,31804,57 - Close?
+numpy/numpy,31803,00 - Bug
+numpy/numpy,31794,04 - Documentation
+numpy/numpy,31794,41 - Static typing
+numpy/numpy,31778,01 - Enhancement
+numpy/numpy,31778,57 - Close?
+numpy/numpy,31777,00 - Bug
+numpy/numpy,31776,00 - Bug
+numpy/numpy,31770,00 - Bug
+numpy/numpy,31767,04 - Documentation
+numpy/numpy,31762,00 - Bug
+numpy/numpy,31762,39 - free-threading
+numpy/numpy,31754,00 - Bug
+numpy/numpy,31751,32 - Installation
+numpy/numpy,31737,41 - Static typing
+numpy/numpy,31736,00 - Bug
+numpy/numpy,31736,component: numpy.ma
+numpy/numpy,31735,00 - Bug
+numpy/numpy,31734,00 - Bug
+numpy/numpy,31734,component: numpy.ufunc
+numpy/numpy,31733,00 - Bug
+numpy/numpy,31725,sustain-2026
+numpy/numpy,31686,00 - Bug
+numpy/numpy,31677,Priority: low
+numpy/numpy,31676,Priority: low
+numpy/numpy,31651,00 - Bug
+numpy/numpy,31635,component: CI
+numpy/numpy,31627,00 - Bug
+numpy/numpy,31625,00 - Bug
+numpy/numpy,31618,00 - Bug
+numpy/numpy,31618,39 - free-threading
+numpy/numpy,31618,27 - OpenBLAS
+numpy/numpy,31608,00 - Bug
+numpy/numpy,31593,00 - Bug
+numpy/numpy,31591,component: CI
+numpy/numpy,31590,00 - Bug
+numpy/numpy,31587,05 - Testing
+numpy/numpy,31587,36 - Build
+numpy/numpy,31587,39 - free-threading
+numpy/numpy,31579,04 - Documentation
+numpy/numpy,31564,00 - Bug
+numpy/numpy,31533,00 - Bug
+numpy/numpy,31513,41 - Static typing
+numpy/numpy,31487,00 - Bug
+numpy/numpy,31486,00 - Bug
+numpy/numpy,31472,00 - Bug
+numpy/numpy,31452,57 - Close?
+numpy/numpy,31451,41 - Static typing
+numpy/numpy,31449,41 - Static typing
+numpy/numpy,31436,00 - Bug
+numpy/numpy,31435,00 - Bug
+numpy/numpy,31432,04 - Documentation
+numpy/numpy,31421,00 - Bug
+numpy/numpy,31419,05 - Testing
+numpy/numpy,31415,00 - Bug
+numpy/numpy,31414,00 - Bug
+numpy/numpy,31414,component: numpy._core
+numpy/numpy,31398,01 - Enhancement
+numpy/numpy,31392,00 - Bug
+numpy/numpy,31386,32 - Installation
+numpy/numpy,31382,00 - Bug
+numpy/numpy,31382,component: numpy.datetime64
+numpy/numpy,31363,00 - Bug
+numpy/numpy,31361,05 - Testing
+numpy/numpy,31359,00 - Bug
+numpy/numpy,31356,04 - Documentation
+numpy/numpy,31351,01 - Enhancement
+numpy/numpy,31351,component: distribution
+numpy/numpy,31350,00 - Bug
+numpy/numpy,31342,00 - Bug
+numpy/numpy,31337,00 - Bug
+numpy/numpy,31337,32 - Installation
+numpy/numpy,31308,01 - Enhancement
+numpy/numpy,31296,04 - Documentation
+numpy/numpy,31295,00 - Bug
+numpy/numpy,31284,00 - Bug
+numpy/numpy,31283,41 - Static typing
+numpy/numpy,31281,00 - Bug
+numpy/numpy,31280,00 - Bug
+numpy/numpy,31280,04 - Documentation
+numpy/numpy,31269,41 - Static typing
+numpy/numpy,31259,04 - Documentation
+numpy/numpy,31259,39 - free-threading
+numpy/numpy,31255,00 - Bug
+numpy/numpy,31254,00 - Bug
+numpy/numpy,31249,00 - Bug
+numpy/numpy,31249,component: numpy.f2py
+numpy/numpy,31248,04 - Documentation
+numpy/numpy,31248,component: numpy.f2py
+numpy/numpy,31243,54 - Needs decision
+numpy/numpy,31239,component: SIMD
+numpy/numpy,31233,41 - Static typing
+numpy/numpy,31232,01 - Enhancement
+numpy/numpy,31232,component: SIMD
+numpy/numpy,31210,00 - Bug
+numpy/numpy,31210,component: numpy.random
+numpy/numpy,31204,01 - Enhancement
+numpy/numpy,31192,00 - Bug
+numpy/numpy,31179,39 - free-threading
+numpy/numpy,31159,01 - Enhancement
+numpy/numpy,31145,00 - Bug
+numpy/numpy,31145,57 - Close?
+numpy/numpy,31144,00 - Bug
+numpy/numpy,31129,component: CI
+numpy/numpy,31127,04 - Documentation
+numpy/numpy,31122,00 - Bug
+numpy/numpy,31112,00 - Bug
+numpy/numpy,31112,39 - free-threading
+numpy/numpy,31109,00 - Bug
+numpy/numpy,31104,00 - Bug
+numpy/numpy,31104,component: numpy.f2py
+numpy/numpy,31103,00 - Bug
+numpy/numpy,31098,01 - Enhancement
+numpy/numpy,31087,00 - Bug
+numpy/numpy,31083,00 - Bug
+numpy/numpy,31083,39 - free-threading
+numpy/numpy,31082,04 - Documentation
+numpy/numpy,31082,50 - Duplicate
+numpy/numpy,31081,00 - Bug
+numpy/numpy,31073,04 - Documentation
+numpy/numpy,31073,component: SIMD
+numpy/numpy,31073,sustain-2026
+numpy/numpy,31055,03 - Maintenance
+numpy/numpy,31046,00 - Bug
+numpy/numpy,31039,57 - Close?
+numpy/numpy,31038,57 - Close?
+numpy/numpy,31038,33 - Question
+numpy/numpy,31037,00 - Bug
+numpy/numpy,31036,00 - Bug
+numpy/numpy,31034,00 - Bug
+numpy/numpy,31031,component: swig
+numpy/numpy,31031,33 - Question
+numpy/numpy,31030,00 - Bug
+numpy/numpy,31027,00 - Bug
+numpy/numpy,31027,component: numpy.lib
+numpy/numpy,31026,01 - Enhancement
+numpy/numpy,31024,00 - Bug
+numpy/numpy,31020,41 - Static typing
+numpy/numpy,31019,00 - Bug
+numpy/numpy,31013,00 - Bug
+numpy/numpy,31011,04 - Documentation
+numpy/numpy,30991,00 - Bug
+numpy/numpy,30985,01 - Enhancement
+numpy/numpy,30985,component: numpy.datetime64
+numpy/numpy,30962,component: CI
+numpy/numpy,30959,00 - Bug
+numpy/numpy,30937,00 - Bug
+numpy/numpy,30937,sprintable
+numpy/numpy,30936,04 - Documentation
+numpy/numpy,30934,04 - Documentation
+numpy/numpy,30926,04 - Documentation
+numpy/numpy,30919,57 - Close?
+numpy/numpy,30919,33 - Question
+numpy/numpy,30917,00 - Bug
+numpy/numpy,30916,00 - Bug
+numpy/numpy,30915,00 - Bug
+numpy/numpy,30915,sprintable
+numpy/numpy,30909,00 - Bug
+numpy/numpy,30909,component: numpy.fft
+numpy/numpy,30907,04 - Documentation
+numpy/numpy,30907,sustain-2026
+numpy/numpy,30906,00 - Bug
+numpy/numpy,30906,39 - free-threading
+numpy/numpy,30903,00 - Bug
+numpy/numpy,30903,component: numpy.datetime64
+numpy/numpy,30900,00 - Bug
+numpy/numpy,30899,00 - Bug
+numpy/numpy,30890,00 - Bug
+numpy/numpy,30886,component: CI
+numpy/numpy,30884,33 - Question
+numpy/numpy,30883,00 - Bug
+numpy/numpy,30883,component: numpy._core
+numpy/numpy,30878,00 - Bug
+numpy/numpy,30876,01 - Enhancement
+numpy/numpy,30874,00 - Bug
+numpy/numpy,30874,57 - Close?
+numpy/numpy,30873,41 - Static typing
+numpy/numpy,30862,00 - Bug
+numpy/numpy,30862,57 - Close?
+numpy/numpy,30857,01 - Enhancement
+numpy/numpy,30857,component: numpy.polynomial
+numpy/numpy,30848,41 - Static typing
+numpy/numpy,30844,00 - Bug
+numpy/numpy,30834,04 - Documentation
+numpy/numpy,30832,57 - Close?
+numpy/numpy,30832,32 - Installation
+numpy/numpy,30830,00 - Bug
+numpy/numpy,30824,01 - Enhancement
+numpy/numpy,30824,component: numpy.random
+numpy/numpy,30821,00 - Bug
+numpy/numpy,30817,component: CI
+numpy/numpy,30816,00 - Bug
+numpy/numpy,30813,01 - Enhancement
+numpy/numpy,30813,04 - Documentation
+numpy/numpy,30813,30 - API
+numpy/numpy,30809,07 - Deprecation
+numpy/numpy,30805,00 - Bug
+numpy/numpy,30804,00 - Bug
+numpy/numpy,30804,component: numpy.f2py
+numpy/numpy,30804,09 - Backport-Candidate
+numpy/numpy,30796,00 - Bug
+numpy/numpy,30795,00 - Bug
+numpy/numpy,30793,01 - Enhancement
+numpy/numpy,30789,33 - Question
+numpy/numpy,30787,07 - Deprecation
+numpy/numpy,30786,00 - Bug
+numpy/numpy,30785,03 - Maintenance
+numpy/numpy,30779,component: CI
+numpy/numpy,30777,01 - Enhancement
+numpy/numpy,30768,00 - Bug
+numpy/numpy,30767,04 - Documentation
+numpy/numpy,30766,component: numpy.polynomial
+numpy/numpy,30762,07 - Deprecation
+numpy/numpy,30755,04 - Documentation
+numpy/numpy,30752,41 - Static typing
+numpy/numpy,30750,04 - Documentation
+numpy/numpy,30749,04 - Documentation
+numpy/numpy,30749,41 - Static typing
+numpy/numpy,30734,04 - Documentation
+numpy/numpy,30733,00 - Bug
+numpy/numpy,30733,27 - OpenBLAS
+numpy/numpy,30732,00 - Bug
+numpy/numpy,30726,00 - Bug
+numpy/numpy,30726,57 - Close?
+numpy/numpy,30720,33 - Question
+numpy/numpy,30715,00 - Bug
+numpy/numpy,30706,00 - Bug
+numpy/numpy,30704,component: numpy._core
+numpy/numpy,30704,63 - C API
+numpy/numpy,30704,39 - free-threading
+numpy/numpy,30684,04 - Documentation
+numpy/numpy,30684,03 - Maintenance
+numpy/numpy,30684,sustain-2026
+numpy/numpy,30681,00 - Bug
+numpy/numpy,30681,04 - Documentation
+numpy/numpy,30681,39 - free-threading
+numpy/numpy,30676,00 - Bug
+numpy/numpy,30674,04 - Documentation
+numpy/numpy,30668,00 - Bug
+numpy/numpy,30663,03 - Maintenance
+numpy/numpy,30659,57 - Close?
+numpy/numpy,30658,00 - Bug
+numpy/numpy,30658,39 - free-threading
+numpy/numpy,30654,04 - Documentation
+numpy/numpy,30651,54 - Needs decision
+numpy/numpy,30651,07 - Deprecation
+numpy/numpy,30648,00 - Bug
+numpy/numpy,30648,39 - free-threading
+numpy/numpy,30641,00 - Bug
+numpy/numpy,30628,41 - Static typing
+numpy/numpy,30627,00 - Bug
+numpy/numpy,30626,33 - Question
+numpy/numpy,30618,00 - Bug
+numpy/numpy,30618,57 - Close?
+numpy/numpy,30603,00 - Bug
+numpy/numpy,30600,04 - Documentation
+numpy/numpy,30597,04 - Documentation
+numpy/numpy,30597,39 - free-threading
+numpy/numpy,30591,00 - Bug
+numpy/numpy,30591,57 - Close?
+numpy/numpy,30590,component: CI
+numpy/numpy,30589,00 - Bug
+numpy/numpy,30589,57 - Close?
+numpy/numpy,30589,33 - Question
+numpy/numpy,30586,06 - Regression
+numpy/numpy,30578,component: CI
+numpy/numpy,30577,00 - Bug
+numpy/numpy,30577,sprintable
+numpy/numpy,30574,01 - Enhancement
+numpy/numpy,30564,01 - Enhancement
+numpy/numpy,30564,component: numpy.ma
+numpy/numpy,30561,01 - Enhancement
+matplotlib/matplotlib,31971,Documentation
+matplotlib/matplotlib,31971,Community support
+matplotlib/matplotlib,31968,GUI: MacOSX
+matplotlib/matplotlib,31965,OS: Apple
+matplotlib/matplotlib,31965,Maintenance
+matplotlib/matplotlib,31964,status: downstream fix required
+matplotlib/matplotlib,31964,first-contribution
+matplotlib/matplotlib,31963,OS: Apple
+matplotlib/matplotlib,31963,Maintenance
+matplotlib/matplotlib,31962,topic: text/fonts
+matplotlib/matplotlib,31961,first-contribution
+matplotlib/matplotlib,31960,status: confirmed bug
+matplotlib/matplotlib,31960,topic: color/color & colormaps
+matplotlib/matplotlib,31960,topic: images
+matplotlib/matplotlib,31955,backend: pdf
+matplotlib/matplotlib,31955,topic: text/fonts
+matplotlib/matplotlib,31955,first-contribution
+matplotlib/matplotlib,31949,OS: Apple
+matplotlib/matplotlib,31949,GUI: Qt
+matplotlib/matplotlib,31942,status: needs clarification
+matplotlib/matplotlib,31939,status: confirmed bug
+matplotlib/matplotlib,31936,GUI: MacOSX
+matplotlib/matplotlib,31936,first-contribution
+matplotlib/matplotlib,31935,Documentation
+matplotlib/matplotlib,31935,first-contribution
+matplotlib/matplotlib,31933,GUI: MacOSX
+matplotlib/matplotlib,31926,status: downstream fix required
+matplotlib/matplotlib,31926,first-contribution
+matplotlib/matplotlib,31925,status: confirmed bug
+matplotlib/matplotlib,31919,topic: markers
+matplotlib/matplotlib,31912,Documentation
+matplotlib/matplotlib,31912,first-contribution
+matplotlib/matplotlib,31901,status: needs clarification
+matplotlib/matplotlib,31899,OS: Apple
+matplotlib/matplotlib,31899,GUI: MacOSX
+matplotlib/matplotlib,31897,Maintenance
+matplotlib/matplotlib,31895,New feature
+matplotlib/matplotlib,31895,OS: Apple
+matplotlib/matplotlib,31892,topic: text/fonts
+matplotlib/matplotlib,31892,first-contribution
+matplotlib/matplotlib,31883,New feature
+matplotlib/matplotlib,31883,topic: animation
+matplotlib/matplotlib,31883,first-contribution
+matplotlib/matplotlib,31881,status: confirmed bug
+matplotlib/matplotlib,31881,first-contribution
+matplotlib/matplotlib,31880,Documentation
+matplotlib/matplotlib,31876,first-contribution
+matplotlib/matplotlib,31875,GUI: MacOSX
+matplotlib/matplotlib,31875,Maintenance
+matplotlib/matplotlib,31869,Documentation
+matplotlib/matplotlib,31869,status: upstream fix required
+matplotlib/matplotlib,31869,first-contribution
+matplotlib/matplotlib,31858,topic: backends
+matplotlib/matplotlib,31813,GUI: MacOSX
+matplotlib/matplotlib,31813,Maintenance
+matplotlib/matplotlib,31809,backend: ipympl
+matplotlib/matplotlib,31809,first-contribution
+matplotlib/matplotlib,31802,topic: text
+matplotlib/matplotlib,31802,topic: ticks axis labels
+matplotlib/matplotlib,31802,topic: text/mathtext
+matplotlib/matplotlib,31802,first-contribution
+matplotlib/matplotlib,31799,first-contribution
+matplotlib/matplotlib,31798,GUI: MacOSX
+matplotlib/matplotlib,31798,Maintenance
+matplotlib/matplotlib,31797,GUI: MacOSX
+matplotlib/matplotlib,31797,Maintenance
+matplotlib/matplotlib,31793,status: needs comment/discussion
+matplotlib/matplotlib,31793,Maintenance
+matplotlib/matplotlib,31791,Maintenance
+matplotlib/matplotlib,31787,topic: polar
+matplotlib/matplotlib,31770,GUI: MacOSX
+matplotlib/matplotlib,31770,Maintenance
+matplotlib/matplotlib,31763,Documentation
+matplotlib/matplotlib,31763,status: needs comment/discussion
+matplotlib/matplotlib,31755,GUI: MacOSX
+matplotlib/matplotlib,31751,GUI: MacOSX
+matplotlib/matplotlib,31751,first-contribution
+matplotlib/matplotlib,31748,topic: annotation
+matplotlib/matplotlib,31747,topic: mplot3d
+matplotlib/matplotlib,31747,Community support
+matplotlib/matplotlib,31747,first-contribution
+matplotlib/matplotlib,31742,topic: mplot3d
+matplotlib/matplotlib,31742,status: confirmed bug
+matplotlib/matplotlib,31730,status: confirmed bug
+matplotlib/matplotlib,31730,topic: figures and subfigures
+matplotlib/matplotlib,31728,status: upstream fix required
+matplotlib/matplotlib,31728,Documentation: build
+matplotlib/matplotlib,31726,topic: mplot3d
+matplotlib/matplotlib,31726,status: confirmed bug
+matplotlib/matplotlib,31723,Documentation
+matplotlib/matplotlib,31717,Community support
+matplotlib/matplotlib,31715,backend: agg
+matplotlib/matplotlib,31702,topic: contour
+matplotlib/matplotlib,31700,topic: plotting methods
+matplotlib/matplotlib,31699,Documentation
+matplotlib/matplotlib,31697,Documentation
+matplotlib/matplotlib,31693,status: duplicate
+matplotlib/matplotlib,31682,Documentation
+matplotlib/matplotlib,31679,Documentation
+matplotlib/matplotlib,31665,topic: mplot3d
+matplotlib/matplotlib,31655,New feature
+matplotlib/matplotlib,31624,Release critical
+matplotlib/matplotlib,31624,Maintenance
+matplotlib/matplotlib,31622,status: confirmed bug
+matplotlib/matplotlib,31622,topic: mpl_toolkit
+matplotlib/matplotlib,31607,New feature
+matplotlib/matplotlib,31597,Documentation
+matplotlib/matplotlib,31597,Difficulty: Hard
+matplotlib/matplotlib,31590,Release critical
+matplotlib/matplotlib,31589,Maintenance
+matplotlib/matplotlib,31586,Performance
+matplotlib/matplotlib,31586,Maintenance
+matplotlib/matplotlib,31585,backend: pdf
+matplotlib/matplotlib,31575,topic: text
+matplotlib/matplotlib,31574,status: confirmed bug
+matplotlib/matplotlib,31574,Release critical
+matplotlib/matplotlib,31568,topic: mplot3d
+matplotlib/matplotlib,31568,status: confirmed bug
+matplotlib/matplotlib,31559,New feature
+matplotlib/matplotlib,31537,status: confirmed bug
+matplotlib/matplotlib,31537,topic: text
+matplotlib/matplotlib,31537,status: has patch
+matplotlib/matplotlib,31536,Community support
+matplotlib/matplotlib,31513,topic: text
+matplotlib/matplotlib,31513,topic: testing
+matplotlib/matplotlib,31513,topic: contour
+matplotlib/matplotlib,31506,Documentation
+matplotlib/matplotlib,31501,New feature
+matplotlib/matplotlib,31500,GUI: MacOSX
+matplotlib/matplotlib,31500,status: duplicate
+matplotlib/matplotlib,31496,Documentation
+matplotlib/matplotlib,31495,backend: agg
+matplotlib/matplotlib,31495,Maintenance
+matplotlib/matplotlib,31493,topic: contour
+matplotlib/matplotlib,31493,topic: plotting methods
+matplotlib/matplotlib,31480,New feature
+matplotlib/matplotlib,31474,Documentation
+matplotlib/matplotlib,31473,Documentation
+matplotlib/matplotlib,31467,New feature
+matplotlib/matplotlib,31467,topic: mplot3d
+matplotlib/matplotlib,31464,Documentation
+matplotlib/matplotlib,31462,status: confirmed bug
+matplotlib/matplotlib,31462,topic: plotting methods
+matplotlib/matplotlib,31457,first-contribution
+matplotlib/matplotlib,31454,Documentation
+matplotlib/matplotlib,31452,Documentation
+matplotlib/matplotlib,31451,Documentation
+matplotlib/matplotlib,31451,status: invalid
+matplotlib/matplotlib,31433,Maintenance
+matplotlib/matplotlib,31424,Maintenance
+matplotlib/matplotlib,31424,first-contribution
+matplotlib/matplotlib,31406,New feature
+matplotlib/matplotlib,31404,status: confirmed bug
+matplotlib/matplotlib,31404,topic: contour
+matplotlib/matplotlib,31400,New feature
+matplotlib/matplotlib,31398,status: upstream fix required
+matplotlib/matplotlib,31398,topic: testing
+matplotlib/matplotlib,31398,first-contribution
+matplotlib/matplotlib,31396,topic: ticks axis labels
+matplotlib/matplotlib,31396,Maintenance
+matplotlib/matplotlib,31388,Documentation
+matplotlib/matplotlib,31388,Community support
+matplotlib/matplotlib,31386,New feature
+matplotlib/matplotlib,31386,status: needs comment/discussion
+matplotlib/matplotlib,31386,first-contribution
+matplotlib/matplotlib,31378,Documentation: examples
+matplotlib/matplotlib,31378,first-contribution
+matplotlib/matplotlib,31369,Documentation
+matplotlib/matplotlib,31369,first-contribution
+matplotlib/matplotlib,31346,Security Hardening
+matplotlib/matplotlib,31340,topic: text/fonts
+matplotlib/matplotlib,31340,first-contribution
+matplotlib/matplotlib,31339,New feature
+matplotlib/matplotlib,31339,status: needs comment/discussion
+matplotlib/matplotlib,31337,Documentation
+matplotlib/matplotlib,31337,status: needs confirmation
+matplotlib/matplotlib,31337,first-contribution
+matplotlib/matplotlib,31335,status: confirmed bug
+matplotlib/matplotlib,31335,topic: contour
+matplotlib/matplotlib,31333,topic: date handling
+matplotlib/matplotlib,31328,New feature
+matplotlib/matplotlib,31320,Documentation
+matplotlib/matplotlib,31320,first-contribution
+matplotlib/matplotlib,31319,status: confirmed bug
+matplotlib/matplotlib,31312,topic: geometry manager
+matplotlib/matplotlib,31302,topic: plotting methods
+matplotlib/matplotlib,31289,GUI: Qt
+matplotlib/matplotlib,31289,backend: agg
+matplotlib/matplotlib,31288,topic: mpl_toolkit
+matplotlib/matplotlib,31286,Maintenance
+matplotlib/matplotlib,31277,topic: mplot3d
+matplotlib/matplotlib,31277,topic: geometry manager
+matplotlib/matplotlib,31276,topic: mplot3d
+matplotlib/matplotlib,31276,status: confirmed bug
+matplotlib/matplotlib,31269,New feature
+matplotlib/matplotlib,31264,Documentation
+matplotlib/matplotlib,31264,topic: typing
+matplotlib/matplotlib,31257,topic: markers
+matplotlib/matplotlib,31256,New feature
+matplotlib/matplotlib,31256,topic: mplot3d
+matplotlib/matplotlib,31256,API: consistency
+matplotlib/matplotlib,31254,Maintenance
+matplotlib/matplotlib,31247,topic: ticks axis labels
+matplotlib/matplotlib,31246,status: needs clarification
+matplotlib/matplotlib,31239,API: consistency
+matplotlib/matplotlib,31239,status: needs comment/discussion
+matplotlib/matplotlib,31239,Maintenance
+matplotlib/matplotlib,31235,Documentation
+matplotlib/matplotlib,31233,topic: collections and mappables
+matplotlib/matplotlib,31232,topic: axes
+matplotlib/matplotlib,31227,New feature
+matplotlib/matplotlib,31227,first-contribution
+matplotlib/matplotlib,31221,Documentation
+matplotlib/matplotlib,31220,topic: text
+matplotlib/matplotlib,31220,topic: text/fonts
+matplotlib/matplotlib,31215,topic: mplot3d
+matplotlib/matplotlib,31215,first-contribution
+matplotlib/matplotlib,31213,topic: mplot3d
+matplotlib/matplotlib,31213,Maintenance
+matplotlib/matplotlib,31211,topic: text/fonts
+matplotlib/matplotlib,31210,topic: text/fonts
+matplotlib/matplotlib,31209,topic: text/fonts
+matplotlib/matplotlib,31208,topic: text/fonts
+matplotlib/matplotlib,31207,topic: text/fonts
+matplotlib/matplotlib,31206,topic: text/fonts
+matplotlib/matplotlib,31205,topic: geometry manager
+matplotlib/matplotlib,31205,Community support
+matplotlib/matplotlib,31199,Documentation
+matplotlib/matplotlib,31197,topic: geometry manager
+matplotlib/matplotlib,31197,Community support
+matplotlib/matplotlib,31195,New feature
+matplotlib/matplotlib,31195,topic: color/color & colormaps
+matplotlib/matplotlib,31194,New feature
+matplotlib/matplotlib,31194,topic: rcparams
+matplotlib/matplotlib,31194,first-contribution
+matplotlib/matplotlib,31182,topic: hist
+matplotlib/matplotlib,31182,topic: plotting methods
+matplotlib/matplotlib,31178,Documentation
+matplotlib/matplotlib,31178,Community support
+matplotlib/matplotlib,31178,topic: color/color & colormaps
+matplotlib/matplotlib,31177,status: confirmed bug
+matplotlib/matplotlib,31177,GUI: tk
+matplotlib/matplotlib,31177,topic: dpi and resolution
+matplotlib/matplotlib,31175,New feature
+matplotlib/matplotlib,31175,first-contribution
+matplotlib/matplotlib,31174,Maintenance
+matplotlib/matplotlib,31173,Documentation
+matplotlib/matplotlib,31173,status: needs comment/discussion
+matplotlib/matplotlib,31173,first-contribution
+matplotlib/matplotlib,31164,status: needs comment/discussion
+matplotlib/matplotlib,31164,Maintenance
+matplotlib/matplotlib,31161,first-contribution
+matplotlib/matplotlib,31159,status: duplicate
+matplotlib/matplotlib,31157,status: invalid
+matplotlib/matplotlib,31157,first-contribution
+matplotlib/matplotlib,31156,Documentation
+matplotlib/matplotlib,31156,status: invalid
+matplotlib/matplotlib,31156,first-contribution
+matplotlib/matplotlib,31149,New feature
+matplotlib/matplotlib,31149,first-contribution
+matplotlib/matplotlib,31147,Documentation
+matplotlib/matplotlib,31147,status: confirmed bug
+matplotlib/matplotlib,31147,topic: geometry manager
+matplotlib/matplotlib,31136,status: needs clarification
+matplotlib/matplotlib,31135,status: needs clarification
+matplotlib/matplotlib,31129,status: invalid
+matplotlib/matplotlib,31127,Documentation
+matplotlib/matplotlib,31127,topic: mplot3d
+matplotlib/matplotlib,31127,first-contribution
+matplotlib/matplotlib,31126,GUI: tk
+matplotlib/matplotlib,31126,topic: dpi and resolution
+matplotlib/matplotlib,31126,first-contribution
+matplotlib/matplotlib,31122,New feature
+matplotlib/matplotlib,31122,first-contribution
+matplotlib/matplotlib,31120,Maintenance
+matplotlib/matplotlib,31118,Maintenance
+matplotlib/matplotlib,31114,OS: Apple
+matplotlib/matplotlib,31114,backend: agg
+matplotlib/matplotlib,31112,Maintenance
+matplotlib/matplotlib,31112,CI: testing
+matplotlib/matplotlib,31109,Community support
+matplotlib/matplotlib,31108,Maintenance
+matplotlib/matplotlib,31108,github_actions
+matplotlib/matplotlib,31106,GUI: MacOSX
+matplotlib/matplotlib,31105,Maintenance
+matplotlib/matplotlib,31104,New feature
+matplotlib/matplotlib,31104,topic: text/fonts
+matplotlib/matplotlib,31104,topic: text/mathtext
+matplotlib/matplotlib,31104,first-contribution
+matplotlib/matplotlib,31097,topic: mplot3d
+matplotlib/matplotlib,31097,Maintenance
+matplotlib/matplotlib,31093,New feature
+matplotlib/matplotlib,31093,topic: mplot3d
+matplotlib/matplotlib,31092,Community support
+matplotlib/matplotlib,31086,topic: ticks axis labels
+matplotlib/matplotlib,31083,Maintenance
+matplotlib/matplotlib,31079,topic: testing
+matplotlib/matplotlib,31079,Maintenance
+matplotlib/matplotlib,31074,topic: mplot3d
+matplotlib/matplotlib,31074,Community support
+matplotlib/matplotlib,31073,status: confirmed bug
+matplotlib/matplotlib,31073,topic: geometry manager
+matplotlib/matplotlib,31066,OS: Apple
+matplotlib/matplotlib,31066,status: needs clarification
+matplotlib/matplotlib,31055,Maintenance
+matplotlib/matplotlib,31054,status: confirmed bug
+matplotlib/matplotlib,31054,Maintenance
+matplotlib/matplotlib,31049,topic: testing
+matplotlib/matplotlib,31027,status: needs comment/discussion
+matplotlib/matplotlib,31027,Maintenance
+matplotlib/matplotlib,31019,Documentation
+matplotlib/matplotlib,31018,Community support
+matplotlib/matplotlib,31017,status: needs confirmation
+matplotlib/matplotlib,31009,status: confirmed bug
+matplotlib/matplotlib,31009,topic: images
+matplotlib/matplotlib,31008,API: consistency
+matplotlib/matplotlib,31003,New feature
+matplotlib/matplotlib,31003,topic: typing
+matplotlib/matplotlib,30996,Documentation
+matplotlib/matplotlib,30990,New feature
+matplotlib/matplotlib,30987,topic: ticks axis labels
+matplotlib/matplotlib,30987,topic: axes
+matplotlib/matplotlib,30961,Documentation
+matplotlib/matplotlib,30961,Build
+matplotlib/matplotlib,30958,New feature
+matplotlib/matplotlib,30957,Maintenance
+matplotlib/matplotlib,30957,Documentation: API
+matplotlib/matplotlib,30953,New feature
+matplotlib/matplotlib,30944,New feature
+matplotlib/matplotlib,30943,status: invalid
+matplotlib/matplotlib,30941,Maintenance
+matplotlib/matplotlib,30934,New feature
+matplotlib/matplotlib,30933,Performance
+matplotlib/matplotlib,30933,Maintenance

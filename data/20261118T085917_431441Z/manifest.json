@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "started_at": "2026-11-18T08:59:17.431441+00:00",
+  "repos": [
+    "pandas-dev/pandas",
+    "numpy/numpy",
+    "matplotlib/matplotlib"
+  ],
+  "start_inclusive": "2026-01-01T00:00:00+00:00",
+  "end_exclusive": "2026-07-01T00:00:00+00:00",
+  "note": "Per-page observations, not an atomic snapshot. closed_at is not necessarily first closure. Labels are current labels. No event history or prediction target collected.",
+  "quality": {
+    "input_records": 849,
+    "duplicates_removed": 0,
+    "invalid_creation_dates": 0,
+    "clean_records": 849,
+    "invalid_closed_durations": 0
+  },
+  "finished_at": "2026-11-18T09:01:16.843855+00:00"
+}
